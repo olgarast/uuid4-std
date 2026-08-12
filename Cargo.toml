@@ -1,0 +1,17 @@
+[package]
+name = "uuid4-std"
+version = "0.1.0"
+edition = "2021"
+authors = ["olgarast"]
+description = "Generate and validate version 4 UUIDs using only the Rust standard library."
+license = "MIT"
+
+[dependencies]
+
+[lib]
+name = "uuid4"
+path = "src/lib.rs"
+
+[[bin]]
+name = "uuid4"
+path = "src/main.rs"
